@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Snake</h1>
+    <div class="topbar">
+      <p>Score: <span id="score">0</span></p>
+      <p>Best: <span id="bestScore">0</span></p>
+    </div>
+
+    <section class="board-wrap">
+      <div id="board" class="board" role="application" aria-label="Snake game board"></div>
+      <div id="overlay" class="overlay hidden" aria-live="polite"></div>
+    </section>
+
+    <div class="actions">
+      <button id="pauseBtn" type="button">Pause</button>
+      <button id="restartBtn" type="button">Restart</button>
+    </div>
+
+    <div class="mobile-controls" aria-label="Directional controls">
+      <button data-dir="up" type="button">Up</button>
+      <div class="mobile-row">
+        <button data-dir="left" type="button">Left</button>
+        <button data-dir="down" type="button">Down</button>
+        <button data-dir="right" type="button">Right</button>
+      </div>
+    </div>
+
+    <p class="hint">Use Arrow keys or WASD to move. Space to pause/resume.</p>
+  </main>
+
+  <script src="snake.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+﻿{
+  "workspace_root": ".",
+  "python_executable": "python",
+  "lond_repo": "external/lond-drs",
+  "simcore_repo": "external/openssl-simcore",
+  "output_dir": "experiments/simcore_lond_drs/outputs/cifar80n_scan",
+
+  "gpu": "0",
+  "seeds": [123, 231, 312],
+
+  "synthetic_data": "cifar80no",
+  "noise_type": "symmetric",
+  "closeset_ratio": 0.8,
+
+  "lond_config": "config/cifar100.cfg",
+  "project_prefix": "simcore_lond_ratio_scan",
+
+  "warmup_base": 50,
+  "epochs": 300,
+
+  "net": "CNN",
+  "batch_size": 128,
+  "lr": 0.05,
+  "warmup_lr": 0.05,
+  "lr_decay": "cosine:50,5e-5,300",
+  "opt": "sgd",
+  "weight_decay": 0.0005,
+  "activation": "relu",
+  "low_dim": 128,
+  "temperature": 0.1,
+  "T": 0.5,
+  "alpha": 1.0,
+  "n_neighbors": 200,
+  "lambda_bcl": 0.3,
+  "lambda_con": 0.5,
+  "top_k": 3,
+  "alpha_id": 0.9,
+  "alpha_ood": 0.1,
+
+  "simcore": {
+    "checkpoint_template": "REPLACE_WITH_SIMCORE_LAST_CKPT_FOR_SEED_{seed}.pth",
+    "train_command_template": null,
+    "train_workdir": "external/openssl-simcore",
+    "min_matched_tensors": 1,
+    "allow_empty_match": false
+  }
+}
